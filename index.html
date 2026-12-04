@@ -1,0 +1,2170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">Dr. Ani Sargsyan — Clinical Cosmetologist & Aesthetic Specialist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+Armenian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Armenian"', 'system-ui', 'sans-serif'],
+            display: ['"Fraunces"', '"Noto Sans Armenian"', 'Georgia', 'serif']
+          },
+          colors: {
+            ivory: '#FAF6F4',
+            blush: '#F3E8E4',
+            espresso: '#231919',
+            taupe: '#6E5C5C',
+            rosewood: '#7A2E3A',
+            champagne: '#C89D7C'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FAF6F4;
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(200, 157, 124, 0.18), transparent 46%),
+        radial-gradient(circle at 88% 12%, rgba(122, 46, 58, 0.08), transparent 42%);
+      color: #231919;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .card-lift {
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px -14px rgba(122, 46, 58, 0.22);
+      border-color: #C89D7C;
+    }
+    .modal-backdrop {
+      backdrop-filter: blur(4px);
+      animation: fadeIn 0.18s ease-out;
+    }
+    .modal-panel {
+      animation: popIn 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .styled-map-frame {
+      filter: sepia(0.28) hue-rotate(-14deg) saturate(1.08) contrast(0.97);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-[#F3E8E4] selection:text-[#7A2E3A]">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-[#FAF6F4]/92 backdrop-blur-md border-b border-[#C89D7C]/45">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-2.5 min-w-0 group">
+        <span class="w-9 h-9 rounded-full bg-[#7A2E3A] text-white font-display text-base font-semibold flex items-center justify-center shrink-0 shadow-xs">
+          A
+        </span>
+        <div class="min-w-0">
+          <span id="brandTitle" class="block font-display text-sm sm:text-base font-semibold text-[#231919] truncate group-hover:text-[#7A2E3A] transition-colors">
+            Dr. Ani Sargsyan
+          </span>
+          <span id="brandClinic" class="block text-[11px] font-medium text-[#6E5C5C] truncate">
+            Aura Skin &amp; Aesthetic Studio
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6 text-xs font-semibold text-[#6E5C5C]">
+        <a id="navAbout" href="#about" class="hover:text-[#7A2E3A] transition-colors">About</a>
+        <a id="navTreatments" href="#treatments" class="hover:text-[#7A2E3A] transition-colors">Treatments</a>
+        <a id="navJournal" href="#journal" class="hover:text-[#7A2E3A] transition-colors">Skin Journal</a>
+        <a id="navHours" href="#hours" class="hover:text-[#7A2E3A] transition-colors">Hours &amp; Location</a>
+      </nav>
+
+      <!-- Right Controls: Trilingual Selector + Book CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="relative">
+          <label for="langSelect" class="sr-only">Language</label>
+          <select
+            id="langSelect"
+            aria-label="Choose language"
+            class="appearance-none min-h-[38px] rounded-full bg-white hover:bg-[#F3E8E4] text-[#231919] border border-[#C89D7C]/65 pl-3 pr-7 py-1.5 text-xs font-semibold shadow-2xs transition-colors cursor-pointer focus:outline-none focus:border-[#7A2E3A]"
+          >
+            <option value="hy">🇦🇲 Հայերեն</option>
+            <option value="en" selected>🇬🇧 English</option>
+            <option value="ru">🇷🇺 Русский</option>
+          </select>
+          <span class="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] text-[#7A2E3A] font-bold" aria-hidden="true">
+            ▾
+          </span>
+        </div>
+
+        <button
+          type="button"
+          data-open-booking
+          class="hidden sm:inline-flex items-center justify-center min-h-[38px] rounded-full bg-[#7A2E3A] hover:bg-[#61222C] text-white text-xs font-semibold px-4 py-1.5 shadow-xs transition-colors cursor-pointer"
+        >
+          <span id="headerBookBtn">Book Visit</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+          aria-label="Toggle menu"
+          class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-white hover:bg-[#F3E8E4] border border-[#C89D7C]/60 text-[#231919] transition-colors cursor-pointer"
+        >
+          <svg id="mobileMenuIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNavDrawer" class="hidden md:hidden bg-[#FAF6F4] border-t border-[#C89D7C]/40 px-4 py-4 space-y-3">
+      <div class="flex flex-col space-y-2 text-sm font-semibold text-[#231919]">
+        <a id="mNavAbout" href="#about" class="py-1.5 hover:text-[#7A2E3A] mobile-nav-link">About</a>
+        <a id="mNavTreatments" href="#treatments" class="py-1.5 hover:text-[#7A2E3A] mobile-nav-link">Treatments</a>
+        <a id="mNavJournal" href="#journal" class="py-1.5 hover:text-[#7A2E3A] mobile-nav-link">Skin Journal</a>
+        <a id="mNavHours" href="#hours" class="py-1.5 hover:text-[#7A2E3A] mobile-nav-link">Hours &amp; Location</a>
+      </div>
+      <div id="mobileSocialRow" class="flex items-center gap-2 pt-1">
+        <!-- Populated by JS -->
+      </div>
+      <button
+        type="button"
+        data-open-booking
+        class="w-full min-h-[44px] rounded-xl bg-[#7A2E3A] hover:bg-[#61222C] text-white text-sm font-semibold px-4 py-2.5 transition-colors cursor-pointer"
+      >
+        <span id="mobileBookBtn">Book Appointment</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-12 sm:pt-12 sm:pb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Hero Copy -->
+        <div class="lg:col-span-7 space-y-5">
+          <span class="inline-flex items-center gap-2 rounded-full bg-[#F3E8E4] border border-[#C89D7C]/60 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#7A2E3A]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#7A2E3A]"></span>
+            <span id="heroBadge">Clinical Cosmetology &amp; Skin Longevity</span>
+          </span>
+
+          <h1 id="heroTitle" class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[#231919] leading-[1.15]">
+            Natural, Luminous Skin Guided by Clinical Precision
+          </h1>
+
+          <p id="heroSubtitle" class="text-sm sm:text-base text-[#6E5C5C] leading-relaxed max-w-2xl">
+            Dr. Ani Sargsyan, MD combines dermatological diagnostics, gentle barrier-first protocols, and subtle aesthetic refinement to help skin stay calm, healthy, and radiant at every age.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button
+              type="button"
+              data-open-booking
+              class="inline-flex items-center justify-center min-h-[46px] rounded-2xl bg-[#7A2E3A] hover:bg-[#61222C] text-white text-sm font-semibold px-6 py-3 shadow-sm transition-colors cursor-pointer"
+            >
+              <span id="heroCtaPrimary">Book Consultation</span>
+            </button>
+            <a
+              id="heroCtaSecondary"
+              href="#treatments"
+              class="inline-flex items-center justify-center min-h-[46px] rounded-2xl bg-white hover:bg-[#F3E8E4] text-[#231919] border border-[#C89D7C]/65 text-sm font-semibold px-5 py-3 transition-colors"
+            >
+              Explore Treatments
+            </a>
+          </div>
+
+          <!-- Specialist Social Media Links -->
+          <div class="pt-1 flex flex-wrap items-center gap-2.5">
+            <span id="heroFollowLabel" class="text-xs font-semibold text-[#6E5C5C] mr-1">Follow Dr. Ani:</span>
+            <div id="heroSocialRow" class="flex items-center gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Credibility Strip -->
+          <div id="heroMetrics" class="grid grid-cols-3 gap-3 pt-4 border-t border-[#C89D7C]/40 max-w-xl">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Hero Visual / Specialist Portrait Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl bg-white border border-[#C89D7C]/65 shadow-sm p-4 sm:p-5">
+            <div class="relative rounded-2xl bg-[#F3E8E4] border border-[#C89D7C]/45 overflow-hidden aspect-[4/4.3] flex items-end justify-center">
+              <!-- Custom Inline SVG Specialist Illustration -->
+              <svg viewBox="0 0 400 430" class="w-full h-full object-cover" role="img" aria-label="Illustrated portrait of cosmetologist Dr. Ani Sargsyan in a warm clinical studio">
+                <defs>
+                  <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#F7ECE8" />
+                    <stop offset="100%" stop-color="#EAD8D1" />
+                  </linearGradient>
+                  <linearGradient id="coatGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="100%" stop-color="#F6EFEA" />
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="430" fill="url(#bgGlow)" />
+                <circle cx="200" cy="168" r="118" fill="#C89D7C" opacity="0.22" />
+                <circle cx="322" cy="88" r="42" fill="#7A2E3A" opacity="0.08" />
+                <path d="M55 360 Q95 318 135 352" stroke="#C89D7C" stroke-width="2" fill="none" opacity="0.55" />
+                <path d="M275 348 Q315 312 352 355" stroke="#7A2E3A" stroke-width="1.8" fill="none" opacity="0.35" />
+
+                <!-- Hair Back -->
+                <path d="M126 155 C122 86, 278 86, 274 155 C284 218, 274 268, 256 286 L144 286 C126 268, 116 218, 126 155 Z" fill="#3B2324" />
+
+                <!-- Neck & Shoulders -->
+                <rect x="179" y="205" width="42" height="52" rx="16" fill="#E9B99F" />
+                <path d="M179 224 Q200 238 221 224 L221 246 Q200 256 179 246 Z" fill="#D59E82" opacity="0.55" />
+
+                <!-- Clinical Coat & Rosewood Top -->
+                <path d="M82 430 C88 322, 134 264, 200 264 C266 264, 312 322, 318 430 Z" fill="url(#coatGrad)" stroke="#C89D7C" stroke-width="1.5" />
+                <path d="M158 266 L200 342 L242 266 L224 262 L200 308 L176 262 Z" fill="#7A2E3A" />
+                <path d="M174 264 L200 314 L226 264" fill="#A44A58" opacity="0.45" />
+                <line x1="200" y1="342" x2="200" y2="430" stroke="#D8C3B8" stroke-width="1.5" />
+
+                <!-- Head & Face -->
+                <path d="M144 146 C144 102, 256 102, 256 146 C256 194, 232 222, 200 222 C168 222, 144 194, 144 146 Z" fill="#F2C6AE" />
+                <!-- Hair Front Framing -->
+                <path d="M142 148 C146 108, 186 98, 214 106 C236 112, 252 126, 258 150 C248 134, 230 124, 212 122 C188 120, 162 132, 142 148 Z" fill="#3B2324" />
+
+                <!-- Brows, Eyes, Nose, Smile -->
+                <path d="M163 148 Q176 142 188 147" stroke="#3B2324" stroke-width="2.4" stroke-linecap="round" fill="none" />
+                <path d="M212 147 Q224 142 237 148" stroke="#3B2324" stroke-width="2.4" stroke-linecap="round" fill="none" />
+                <ellipse cx="176" cy="158" rx="6.5" ry="4.5" fill="#231919" />
+                <circle cx="174" cy="156.5" r="1.6" fill="#FFFFFF" />
+                <ellipse cx="224" cy="158" rx="6.5" ry="4.5" fill="#231919" />
+                <circle cx="222" cy="156.5" r="1.6" fill="#FFFFFF" />
+                <ellipse cx="164" cy="171" rx="9" ry="4.5" fill="#E68B8C" opacity="0.35" />
+                <ellipse cx="236" cy="171" rx="9" ry="4.5" fill="#E68B8C" opacity="0.35" />
+                <path d="M200 158 L197 175 Q200 178 204 175" stroke="#C89378" stroke-width="2" stroke-linecap="round" fill="none" />
+                <path d="M187 188 Q200 197 213 188" stroke="#9B4954" stroke-width="2.4" stroke-linecap="round" fill="none" />
+
+                <!-- Subtle Badge Pill inside Illustration -->
+                <rect x="24" y="24" width="166" height="32" rx="16" fill="#FAF6F4" stroke="#C89D7C" stroke-width="1.2" />
+                <circle cx="40" cy="40" r="5" fill="#7A2E3A" />
+                <text x="52" y="44" fill="#231919" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">MD · Aesthetic Medicine</text>
+              </svg>
+
+              <!-- Floating Spec Caption -->
+              <div class="absolute bottom-3 left-3 right-3 rounded-xl bg-[#FAF6F4]/95 backdrop-blur-xs border border-[#C89D7C]/60 px-3.5 py-2.5 flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <p id="cardDoctorName" class="text-xs font-bold text-[#231919] truncate">Dr. Ani Sargsyan, MD</p>
+                  <p id="cardDoctorRole" class="text-[11px] text-[#6E5C5C] truncate">Dermatology &amp; Clinical Cosmetology</p>
+                </div>
+                <span id="cardAcceptingBadge" class="shrink-0 rounded-full bg-[#7A2E3A] text-white text-[10px] font-bold px-2.5 py-1">
+                  Accepting Clients
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Clinical Approach Section -->
+    <section id="about" class="py-12 sm:py-16 bg-white/75 border-y border-[#C89D7C]/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-8">
+          <span id="aboutTag" class="text-xs font-bold uppercase tracking-wider text-[#7A2E3A]">About the Specialist</span>
+          <h2 id="aboutTitle" class="font-display text-2xl sm:text-4xl font-semibold text-[#231919] mt-1">
+            Evidence-Led Care That Respects Your Skin Barrier
+          </h2>
+          <p id="aboutDesc" class="text-sm sm:text-base text-[#6E5C5C] mt-3 leading-relaxed">
+            Every treatment starts with an unhurried skin assessment, hydration and sensitivity mapping, and a realistic plan tailored to your lifestyle—never aggressive shortcuts or over-filled results.
+          </p>
+        </div>
+
+        <div id="pillarsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Treatments & Base Pricing Section -->
+    <section id="treatments" class="py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7">
+          <div>
+            <span id="treatmentsTag" class="text-xs font-bold uppercase tracking-wider text-[#7A2E3A]">Services &amp; Base Pricing</span>
+            <h2 id="treatmentsTitle" class="font-display text-2xl sm:text-4xl font-semibold text-[#231919] mt-1">
+              Signature Aesthetic Protocols
+            </h2>
+            <p id="treatmentsSubtitle" class="text-sm text-[#6E5C5C] mt-1.5 max-w-xl">
+              Click any treatment to open its detailed protocol pop-up with steps, downtime, aftercare, and direct booking.
+            </p>
+          </div>
+
+          <!-- Category Filter Buttons -->
+          <div id="treatmentFilters" class="flex flex-wrap gap-2" role="group" aria-label="Filter treatments by category">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div id="treatmentsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Skincare & Aesthetic Blog / Journal Section -->
+    <section id="journal" class="py-12 sm:py-16 bg-white/75 border-y border-[#C89D7C]/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-8">
+          <span id="journalTag" class="text-xs font-bold uppercase tracking-wider text-[#7A2E3A]">Educational Notes</span>
+          <h2 id="journalTitle" class="font-display text-2xl sm:text-4xl font-semibold text-[#231919] mt-1">
+            Skincare &amp; Aesthetic Journal
+          </h2>
+          <p id="journalSubtitle" class="text-sm sm:text-base text-[#6E5C5C] mt-1.5">
+            Practical guides on skin barrier recovery, seasonal routines, and preparing for aesthetic procedures.
+          </p>
+        </div>
+
+        <div id="blogGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Hours & Location Overview Section -->
+    <section id="hours" class="py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="rounded-3xl bg-white border border-[#C89D7C]/65 shadow-sm p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span id="hoursTag" class="text-xs font-bold uppercase tracking-wider text-[#7A2E3A]">Clinic Schedule</span>
+            <h2 id="hoursTitle" class="font-display text-2xl sm:text-3xl font-semibold text-[#231919]">
+              Calm, By-Appointment Studio Hours
+            </h2>
+            <p id="hoursDesc" class="text-sm text-[#6E5C5C] leading-relaxed">
+              Appointments are spaced thoughtfully so each patient receives unhurried consultation, preparation, and post-care guidance.
+            </p>
+
+            <div id="studioHoursTable" class="divide-y divide-[#C89D7C]/35 border-y border-[#C89D7C]/35 text-sm">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="pt-1 flex flex-wrap items-center gap-3 text-xs text-[#6E5C5C]">
+              <span id="studioAddressLine" class="font-semibold text-[#231919]"></span>
+              <span>·</span>
+              <span id="studioPhoneLine"></span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 rounded-2xl bg-[#F3E8E4] border border-[#C89D7C]/55 p-5 sm:p-6 space-y-4">
+            <span id="consultCardBadge" class="inline-block rounded-full bg-white text-[#7A2E3A] border border-[#C89D7C]/50 text-[11px] font-bold px-3 py-1">
+              First-Time Patients
+            </span>
+            <h3 id="consultCardTitle" class="font-display text-xl font-semibold text-[#231919]">
+              Not Sure Which Treatment Fits Your Skin?
+            </h3>
+            <p id="consultCardDesc" class="text-xs sm:text-sm text-[#6E5C5C] leading-relaxed">
+              Start with a 30-minute diagnostic skin consultation and home-care review. We evaluate barrier health, pigmentation, and sensitivity before recommending a protocol.
+            </p>
+            <button
+              type="button"
+              data-open-booking
+              data-preselect-consult="true"
+              class="w-full min-h-[46px] rounded-2xl bg-[#7A2E3A] hover:bg-[#61222C] text-white text-sm font-semibold px-4 py-2.5 shadow-xs transition-colors cursor-pointer"
+            >
+              <span id="consultCardBtn">Schedule Skin Consultation</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Social Links & Styled Google Map on the Right -->
+  <footer class="bg-[#231919] text-[#FAF6F4] border-t border-[#C89D7C]/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left & Middle Footer Info + Social Media Icons -->
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <p id="footerBrand" class="font-display text-xl sm:text-2xl font-semibold text-white">
+              Dr. Ani Sargsyan · Aura Skin &amp; Aesthetic Studio
+            </p>
+            <p id="footerTagline" class="text-xs sm:text-sm text-[#E5D5CE] mt-1.5 max-w-lg leading-relaxed">
+              Personalized cosmetology, skin barrier restoration, and subtle aesthetic care in central Yerevan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-[#E5D5CE]">
+            <div class="rounded-2xl bg-white/5 border border-[#C89D7C]/25 p-3.5 space-y-1">
+              <p id="footerAddressLabel" class="text-[10px] font-bold uppercase tracking-wider text-[#C89D7C]">
+                Studio Address
+              </p>
+              <p id="footerAddressValue" class="font-semibold text-white">
+                18 Amiryan Street, Suite 4A, Yerevan
+              </p>
+              <p id="footerLandmarkValue" class="text-[#D4C2BA]">
+                Central district · Quiet courtyard entrance
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-white/5 border border-[#C89D7C]/25 p-3.5 space-y-1">
+              <p id="footerContactLabel" class="text-[10px] font-bold uppercase tracking-wider text-[#C89D7C]">
+                Direct Contact &amp; Hours
+              </p>
+              <p class="font-semibold text-white">+374 (10) 54-82-19</p>
+              <p id="footerHoursSummary" class="text-[#D4C2BA]">Mon–Sat · By appointment</p>
+            </div>
+          </div>
+
+          <!-- Specialist Social Media Icons -->
+          <div class="space-y-2">
+            <p id="footerSocialLabel" class="text-[11px] font-bold uppercase tracking-wider text-[#C89D7C]">
+              Connect with the Specialist
+            </p>
+            <div id="footerSocialRow" class="flex flex-wrap items-center gap-2.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Styled Google Map Matching the Design -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-[#322325] border border-[#C89D7C]/45 p-3 shadow-lg space-y-2.5">
+            <div class="flex items-center justify-between gap-2 px-1">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#C89D7C] shrink-0"></span>
+                <span id="mapCardTitle" class="text-xs font-semibold text-white truncate">
+                  Aura Skin Studio · Google Map
+                </span>
+              </div>
+              <a
+                id="openGoogleMapsLink"
+                href="https://www.google.com/maps/search/?api=1&query=18+Amiryan+Street+Yerevan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-[11px] font-semibold text-[#E8C5AA] hover:text-white underline underline-offset-2 shrink-0"
+              >
+                <span id="openMapsLabel">Open in Google Maps</span> ↗
+              </a>
+            </div>
+
+            <div class="relative h-52 sm:h-56 w-full rounded-xl overflow-hidden border border-[#C89D7C]/35 bg-[#2A1D1F]">
+              <iframe
+                title="Google Map location for Dr. Ani Sargsyan Cosmetology Studio on Amiryan Street, Yerevan"
+                src="https://www.google.com/maps?q=Amiryan+St+18,+Yerevan,+Armenia&output=embed"
+                class="styled-map-frame w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+              <div class="pointer-events-none absolute bottom-2.5 left-2.5 right-2.5 rounded-lg bg-[#FAF6F4]/95 text-[#231919] border border-[#C89D7C]/70 px-3 py-1.5 flex items-center justify-between gap-2 text-[11px] shadow-sm">
+                <span id="mapPinText" class="font-semibold truncate">18 Amiryan St, Suite 4A</span>
+                <span class="font-bold text-[#7A2E3A] shrink-0">★ 4.9</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-[#C89D7C]/20 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-[#C9B7AF]">
+        <p id="footerLegal">
+          © <span id="yearSpan">2026</span> Dr. Ani Sargsyan · Illustrative cosmetology case study
+        </p>
+        <p id="footerDisclaimer">
+          Sample clinical notes, pricing &amp; schedules for demonstration
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       POP-UP MODAL 1: DETAILED TREATMENT PROTOCOL
+       ========================================================================= -->
+  <div
+    id="treatmentModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#231919]/60 modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tModalTitle"
+  >
+    <div class="modal-panel w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#FAF6F4] border border-[#C89D7C] shadow-2xl p-5 sm:p-7 space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b border-[#C89D7C]/40 pb-4">
+        <div>
+          <span id="tModalCategory" class="inline-block rounded-full bg-[#F3E8E4] text-[#7A2E3A] border border-[#C89D7C]/50 text-[11px] font-bold px-3 py-0.5 mb-1.5">
+            Category
+          </span>
+          <h3 id="tModalTitle" class="font-display text-xl sm:text-2xl font-semibold text-[#231919]">
+            Treatment Title
+          </h3>
+          <p id="tModalMeta" class="text-xs font-semibold text-[#6E5C5C] mt-1">
+            60 min · $85
+          </p>
+        </div>
+        <button
+          type="button"
+          id="closeTreatmentModal"
+          aria-label="Close treatment details"
+          class="w-9 h-9 rounded-full bg-white hover:bg-[#F3E8E4] border border-[#C89D7C]/60 text-[#231919] flex items-center justify-center font-bold text-sm shrink-0 cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <p id="tModalSummary" class="text-sm text-[#231919] leading-relaxed"></p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+        <div class="rounded-2xl bg-white border border-[#C89D7C]/50 p-3.5 space-y-1.5">
+          <h4 id="tModalStepsHeading" class="font-bold uppercase tracking-wider text-[#7A2E3A] text-[11px]">
+            Session Steps
+          </h4>
+          <ul id="tModalStepsList" class="space-y-1 text-[#231919] list-disc list-inside"></ul>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-[#C89D7C]/50 p-3.5 space-y-2.5">
+          <div>
+            <h4 id="tModalDowntimeHeading" class="font-bold uppercase tracking-wider text-[#7A2E3A] text-[11px]">
+              Recovery &amp; Downtime
+            </h4>
+            <p id="tModalDowntime" class="text-[#231919] mt-0.5 leading-relaxed"></p>
+          </div>
+          <div>
+            <h4 id="tModalAftercareHeading" class="font-bold uppercase tracking-wider text-[#7A2E3A] text-[11px]">
+              Post-Care Notes
+            </h4>
+            <p id="tModalAftercare" class="text-[#6E5C5C] mt-0.5 leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-[#F3E8E4] border border-[#C89D7C]/55 p-3.5 text-xs">
+        <span id="tModalContraLabel" class="font-bold text-[#7A2E3A]">Precautions: </span>
+        <span id="tModalContraText" class="text-[#231919]"></span>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-end gap-2.5 pt-2">
+        <button
+          type="button"
+          id="tModalCloseSecondary"
+          class="w-full sm:w-auto min-h-[44px] rounded-2xl bg-white hover:bg-[#F3E8E4] text-[#231919] border border-[#C89D7C]/65 text-xs font-semibold px-5 py-2.5 cursor-pointer"
+        >
+          <span id="tModalCloseBtnText">Close</span>
+        </button>
+        <button
+          type="button"
+          id="tModalBookBtn"
+          class="w-full sm:w-auto min-h-[44px] rounded-2xl bg-[#7A2E3A] hover:bg-[#61222C] text-white text-xs font-semibold px-6 py-2.5 shadow-xs cursor-pointer"
+        >
+          <span id="tModalBookBtnText">Book This Treatment</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       POP-UP MODAL 2: FULL BLOG ARTICLE READER
+       ========================================================================= -->
+  <div
+    id="blogModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#231919]/60 modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bModalTitle"
+  >
+    <div class="modal-panel w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#FAF6F4] border border-[#C89D7C] shadow-2xl p-5 sm:p-7 space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b border-[#C89D7C]/40 pb-4">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold text-[#7A2E3A] mb-1.5">
+            <span id="bModalTag" class="rounded-full bg-[#F3E8E4] border border-[#C89D7C]/50 px-2.5 py-0.5">Tag</span>
+            <span id="bModalReadTime" class="text-[#6E5C5C]">5 min read</span>
+          </div>
+          <h3 id="bModalTitle" class="font-display text-xl sm:text-2xl font-semibold text-[#231919] leading-snug">
+            Article Title
+          </h3>
+        </div>
+        <button
+          type="button"
+          id="closeBlogModal"
+          aria-label="Close article"
+          class="w-9 h-9 rounded-full bg-white hover:bg-[#F3E8E4] border border-[#C89D7C]/60 text-[#231919] flex items-center justify-center font-bold text-sm shrink-0 cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div id="bModalBody" class="space-y-3.5 text-sm text-[#231919] leading-relaxed">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="rounded-2xl bg-white border border-[#C89D7C]/55 p-4 space-y-1.5">
+        <h4 id="bModalTakeawayHeading" class="text-xs font-bold uppercase tracking-wider text-[#7A2E3A]">
+          Key Specialist Takeaway
+        </h4>
+        <p id="bModalTakeaway" class="text-xs sm:text-sm text-[#6E5C5C] leading-relaxed"></p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+        <button
+          type="button"
+          id="bModalCloseSecondary"
+          class="w-full sm:w-auto min-h-[44px] rounded-2xl bg-white hover:bg-[#F3E8E4] text-[#231919] border border-[#C89D7C]/65 text-xs font-semibold px-5 py-2.5 cursor-pointer"
+        >
+          <span id="bModalCloseBtnText">Back to Journal</span>
+        </button>
+        <button
+          type="button"
+          id="bModalBookBtn"
+          class="w-full sm:w-auto min-h-[44px] rounded-2xl bg-[#7A2E3A] hover:bg-[#61222C] text-white text-xs font-semibold px-6 py-2.5 shadow-xs cursor-pointer"
+        >
+          <span id="bModalBookBtnText">Book Related Consultation</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       POP-UP MODAL 3: APPOINTMENT BOOKING REQUEST
+       ========================================================================= -->
+  <div
+    id="bookingModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#231919]/60 modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bookModalTitle"
+  >
+    <div class="modal-panel w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-3xl bg-[#FAF6F4] border border-[#C89D7C] shadow-2xl p-5 sm:p-7 space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b border-[#C89D7C]/40 pb-4">
+        <div>
+          <span id="bookModalBadge" class="inline-block rounded-full bg-[#F3E8E4] text-[#7A2E3A] border border-[#C89D7C]/50 text-[11px] font-bold px-3 py-0.5 mb-1">
+            Online Request
+          </span>
+          <h3 id="bookModalTitle" class="font-display text-xl sm:text-2xl font-semibold text-[#231919]">
+            Book Your Appointment
+          </h3>
+          <p id="bookModalSub" class="text-xs text-[#6E5C5C] mt-0.5">
+            Select a treatment, preferred day, and time window.
+          </p>
+        </div>
+        <button
+          type="button"
+          id="closeBookingModal"
+          aria-label="Close booking modal"
+          class="w-9 h-9 rounded-full bg-white hover:bg-[#F3E8E4] border border-[#C89D7C]/60 text-[#231919] flex items-center justify-center font-bold text-sm shrink-0 cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <form id="bookingForm" class="space-y-4">
+        <div>
+          <label id="labelServiceSelect" for="bookingService" class="block text-xs font-bold text-[#231919] mb-1.5">
+            Treatment or Consultation
+          </label>
+          <select
+            id="bookingService"
+            class="w-full min-h-[44px] rounded-xl bg-white border border-[#C89D7C]/70 px-3.5 py-2 text-xs sm:text-sm text-[#231919] focus:outline-none focus:border-[#7A2E3A]"
+          >
+            <!-- Populated by JS -->
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label id="labelDateInput" for="bookingDate" class="block text-xs font-bold text-[#231919] mb-1.5">
+              Preferred Date
+            </label>
+            <input
+              type="date"
+              id="bookingDate"
+              required
+              class="w-full min-h-[44px] rounded-xl bg-white border border-[#C89D7C]/70 px-3.5 py-2 text-xs sm:text-sm text-[#231919] focus:outline-none focus:border-[#7A2E3A]"
+            />
+          </div>
+
+          <div>
+            <label id="labelSlotSelect" for="bookingSlot" class="block text-xs font-bold text-[#231919] mb-1.5">
+              Time Window
+            </label>
+            <select
+              id="bookingSlot"
+              class="w-full min-h-[44px] rounded-xl bg-white border border-[#C89D7C]/70 px-3.5 py-2 text-xs sm:text-sm text-[#231919] focus:outline-none focus:border-[#7A2E3A]"
+            >
+              <option value="10:00">10:00</option>
+              <option value="12:00">12:00</option>
+              <option value="14:30">14:30</option>
+              <option value="17:00">17:00</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label id="labelClientName" for="clientName" class="block text-xs font-bold text-[#231919] mb-1.5">
+              Your Name
+            </label>
+            <input
+              type="text"
+              id="clientName"
+              required
+              placeholder="Narine Petrosyan"
+              class="w-full min-h-[44px] rounded-xl bg-white border border-[#C89D7C]/70 px-3.5 py-2 text-xs sm:text-sm text-[#231919] focus:outline-none focus:border-[#7A2E3A]"
+            />
+          </div>
+
+          <div>
+            <label id="labelClientPhone" for="clientPhone" class="block text-xs font-bold text-[#231919] mb-1.5">
+              Phone or Messenger
+            </label>
+            <input
+              type="tel"
+              id="clientPhone"
+              required
+              placeholder="+374 91 00 00 00"
+              class="w-full min-h-[44px] rounded-xl bg-white border border-[#C89D7C]/70 px-3.5 py-2 text-xs sm:text-sm text-[#231919] focus:outline-none focus:border-[#7A2E3A]"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label id="labelClientNotes" for="clientNotes" class="block text-xs font-bold text-[#231919] mb-1.5">
+            Skin Notes (Optional)
+          </label>
+          <textarea
+            id="clientNotes"
+            rows="2"
+            placeholder="Sensitivity, current skincare products, or goals..."
+            class="w-full rounded-xl bg-white border border-[#C89D7C]/70 px-3.5 py-2 text-xs sm:text-sm text-[#231919] focus:outline-none focus:border-[#7A2E3A]"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          id="submitBookingBtn"
+          class="w-full min-h-[46px] rounded-2xl bg-[#7A2E3A] hover:bg-[#61222C] text-white text-sm font-semibold px-4 py-3 shadow-xs transition-colors cursor-pointer"
+        >
+          Confirm Request
+        </button>
+      </form>
+
+      <!-- Confirmation Receipt Panel -->
+      <div id="bookingConfirmation" class="hidden rounded-2xl bg-white border border-[#C89D7C] p-5 space-y-3 text-xs sm:text-sm">
+        <div class="inline-flex items-center gap-1.5 rounded-full bg-[#F3E8E4] text-[#7A2E3A] text-[11px] font-bold px-3 py-1">
+          <span id="confirmBadgeText">Request Logged</span>
+        </div>
+        <h4 id="confirmTitle" class="font-display text-lg font-semibold text-[#231919]">
+          Appointment Request Prepared
+        </h4>
+        <p id="confirmSummary" class="text-[#6E5C5C] leading-relaxed"></p>
+        <div id="confirmDetailsBox" class="rounded-xl bg-[#FAF6F4] border border-[#C89D7C]/45 p-3 space-y-1 text-xs text-[#231919]"></div>
+        <button
+          type="button"
+          id="bookAnotherBtn"
+          class="w-full min-h-[42px] rounded-xl bg-[#F3E8E4] hover:bg-[#EAD8D2] text-[#7A2E3A] font-semibold px-4 py-2 cursor-pointer"
+        >
+          <span id="bookAnotherText">Create Another Request</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       TRILINGUAL CONTENT & DYNAMIC RENDERING ENGINE
+       ========================================================================= -->
+  <script>
+    const SPECIALIST_LINKS = {
+      socials: [
+        { name: 'Instagram', icon: 'instagram', url: 'https://instagram.com' },
+        { name: 'Telegram', icon: 'telegram', url: 'https://t.me' },
+        { name: 'WhatsApp', icon: 'whatsapp', url: 'https://whatsapp.com' },
+        { name: 'TikTok', icon: 'tiktok', url: 'https://tiktok.com' },
+        { name: 'Facebook', icon: 'facebook', url: 'https://facebook.com' }
+      ],
+      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=18+Amiryan+Street+Yerevan',
+      mapsEmbed: 'https://www.google.com/maps?q=Amiryan+St+18,+Yerevan,+Armenia&output=embed'
+    };
+
+    const CONTENT = {
+      hy: {
+        pageTitle: 'Դոկտոր Անի Սարգսյան — Կլինիկական Կոսմետոլոգ և Էսթետիկ Մասնագետ',
+        brandTitle: 'Դոկտոր Անի Սարգսյան',
+        brandClinic: 'Aura Skin & Aesthetic Studio',
+        nav: {
+          about: 'Մասին',
+          treatments: 'Ծառայություններ',
+          journal: 'Բլոգ',
+          hours: 'Ժամեր և Հասցե',
+          bookShort: 'Գրանցվել',
+          bookFull: 'Ամրագրել Այցը'
+        },
+        hero: {
+          badge: 'Կլինիկական Կոսմետոլոգիա և Մաշկի Առողջություն',
+          title: 'Բնական և Փայլուն Մաշկ՝ Կլինիկական Ճշգրտությամբ',
+          subtitle: 'Դոկտոր Անի Սարգսյանը համադրում է մաշկի ախտորոշումը, պաշտպանիչ պատնեշի վերականգնումը և նուրբ էսթետիկ մոտեցումը՝ ապահովելով առողջ ու հանգիստ տեսք։',
+          ctaPrimary: 'Ամրագրել Խորհրդատվություն',
+          ctaSecondary: 'Տեսնել Ծառայությունները',
+          followLabel: 'Հետևել մասնագետին՝',
+          cardName: 'Դոկտոր Անի Սարգսյան, բ.գ.թ.',
+          cardRole: 'Մաշկաբանություն և Կլինիկական Կոսմետոլոգիա',
+          cardBadge: 'Ընդունելություն',
+          metrics: [
+            { value: '8+ տարի', label: 'Կլինիկական փորձ' },
+            { value: '2,400+', label: 'Բուժական այց' },
+            { value: '100%', label: 'Անհատական պլան' }
+          ]
+        },
+        about: {
+          tag: 'Մասնագետի Մոտեցումը',
+          title: 'Ապացուցողական Խնամք՝ Հարգելով Մաշկի Պատնեշը',
+          desc: 'Յուրաքանչյուր այց սկսվում է մաշկի մանրակրկիտ զննումից, խոնավության ու զգայունության գնահատումից և իրատեսական ծրագրի կազմումից՝ առանց ագրեսիվ միջամտությունների։',
+          pillars: [
+            {
+              title: 'Ախտորոշում Մինչև Պրոցեդուրան',
+              desc: 'Գնահատում ենք մաշկի պատնեշի վիճակը, ֆոտոտիպը և ընթացիկ խնամքը՝ ընտրելով միայն համապատասխան մեթոդները։'
+            },
+            {
+              title: 'Նուրբ և Վերահսկելի Արդյունք',
+              desc: 'Կենտրոնանում ենք հյուսվածքների որակի, խոնավության հավասարակշռության և բնական միմիկայի պահպանման վրա։'
+            },
+            {
+              title: 'Հստակ Խնամք Այցից Հետո',
+              desc: 'Տրամադրում ենք պարզ տնային խնամքի քայլեր և վերականգնման ժամկետներ՝ կանխելով գրգռվածությունը։'
+            }
+          ]
+        },
+        treatmentsSection: {
+          tag: 'Ծառայություններ և Բազային Գներ',
+          title: 'Հիմնական Էսթետիկ Պրոցեդուրաներ',
+          subtitle: 'Սեղմեք ցանկացած ծառայության վրա՝ մանրամասն արձանագրությունը, վերականգնման ժամկետները և գրանցման պատուհանը բացելու համար։',
+          categories: {
+            all: 'Բոլորը',
+            facial: 'Դեմք և Պատնեշ',
+            revital: 'Կենսաակտիվացում',
+            peel: 'Պիլինգ և Լազեր'
+          },
+          detailsBtn: 'Մանրամասն Արձանագրություն',
+          bookBtn: 'Գրանցվել',
+          durationUnit: 'րոպե',
+          items: [
+            {
+              id: 'diag-consult',
+              category: 'facial',
+              title: 'Մաշկի Ախտորոշիչ Խորհրդատվություն',
+              duration: 30,
+              price: '12,000 ֏',
+              shortDesc: 'Մաշկի վիճակի գնահատում, խնդիրների վերլուծություն և անհատական խնամքի պլանի կազմում։',
+              steps: [
+                'Մաշկի խոնավության, զգայունության և պիգմենտացիայի գնահատում',
+                'Ընթացիկ տնային խնամքի միջոցների վերլուծություն',
+                'Պրոցեդուրաների հաջորդականության և տնային ռեժիմի կազմում'
+              ],
+              downtime: 'Առանց վերականգնողական շրջանի',
+              aftercare: 'Կարող եք անմիջապես վերադառնալ առօրյա գործերին։',
+              contraindications: 'Հակացուցումներ չունի՝ հարմար է առաջին այցի համար։'
+            },
+            {
+              id: 'barrier-facial',
+              category: 'facial',
+              title: 'Պատնեշի Վերականգնման Բուժական Խնամք',
+              duration: 60,
+              price: '24,000 ֏',
+              shortDesc: 'Խորը հանգստացնող և վերականգնող խնամք՝ գրգռված, չոր կամ գերզգայուն մաշկի համար։',
+              steps: [
+                'Նուրբ մաքրում առանց սուլֆատների և ագրեսիվ շփման',
+                'Կերամիդային և պանթենոլային շիճուկների կիրառում',
+                'Հանգստացնող ալգինատային դիմակ և LED լուսաթերապիա'
+              ],
+              downtime: '0 օր · մաշկը թարմ և հանգիստ է',
+              aftercare: '24 ժամ խուսափել շոգ բաղնիքից և ակտիվ թթուներից։',
+              contraindications: 'Ակտիվ բորբոքային ցանավորում կամ մաշկային վարակ տվյալ հատվածում։'
+            },
+            {
+              id: 'hydra-glow',
+              category: 'facial',
+              title: 'Ապարատային Խորը Խոնավացում և Փայլ',
+              duration: 55,
+              price: '26,000 ֏',
+              shortDesc: 'Անցավ խորը մաքրում և ինտենսիվ խոնավացում՝ մաշկի առաձգականությունն ու փայլը բարձրացնելու համար։',
+              steps: [
+                'Վակուումային նուրբ մաքրում և ֆերմենտային նախապատրաստում',
+                'Հիալուրոնաթթվային և հակաօքսիդանտային ներարկում առանց ասեղի',
+                'Արևապաշտպան քսուքի կիրառում (SPF 50+)'
+              ],
+              downtime: '0–1 օր · թեթև կարմրություն միայն զգայուն մաշկի դեպքում',
+              aftercare: 'Օգտագործել խոնավացնող միջոց և SPF ամեն առավոտ։',
+              contraindications: 'Բաց վերքեր, հերպեսի սրացում կամ անհատական անտանելիություն։'
+            },
+            {
+              id: 'biorevitalization',
+              category: 'revital',
+              title: 'Բիոռևիտալիզացիա (Հիալուրոնային Խորը Խոնավացում)',
+              duration: 45,
+              price: '42,000 ֏',
+              shortDesc: 'Մաշկի խորը խոնավեցում և խտության բարելավում՝ չորության ու նուրբ կնճիռների նվազեցման նպատակով։',
+              steps: [
+                'Տեղային անզգայացնող քսուքի կիրառում (20–25 րոպե)',
+                'Ստաբիլացված հիալուրոնաթթվի միկրոներարկումներ ըստ ցուցման',
+                'Հակասեպտիկ և հանգստացնող վերջնական խնամք'
+              ],
+              downtime: '1–2 օր · փոքր պապուլաներ ներարկման կետերում',
+              aftercare: '48 ժամ խուսափել ֆիզիկական ծանրաբեռնվածությունից, շոգից և ալկոհոլից։',
+              contraindications: 'Հղիություն, կրծքով կերակրում, արյան մակարդելիության խանգարում կամ բորբոքում։'
+            },
+            {
+              id: 'polynucleotides',
+              category: 'revital',
+              title: 'Պոլինուկլեոտիդային Վերականգնող Թերապիա',
+              duration: 45,
+              price: '48,000 ֏',
+              shortDesc: 'Բջջային վերականգնման խթանում՝ հոգնած, բարակած կամ աչքերի շուրջ մաշկի որակի բարելավման համար։',
+              steps: [
+                'Մաշկի մանրակրկիտ հակասեպտիկ մշակում և անզգայացում',
+                'Պոլինուկլեոտիդային կոմպլեքսի նուրբ ներմուծում',
+                'Հանգստացնող բալզամի կիրառում'
+              ],
+              downtime: '1–2 օր · թեթև այտուց կամ կետային հետքեր',
+              aftercare: 'Խուսափել արևի ուղիղ ճառագայթներից և ակտիվ ռետինոիդներից 3 օր։',
+              contraindications: 'Հղիություն, լակտացիա, աուտոիմուն սրացումներ կամ հակաբիոտիկային բուժման շրջան։'
+            },
+            {
+              id: 'gentle-peel',
+              category: 'peel',
+              title: 'Նուրբ Կենսապիլինգ և Մաշկի Հարթեցում',
+              duration: 40,
+              price: '22,000 ֏',
+              shortDesc: 'Մաշկի երանգի հարթեցում և ծակոտիների տեսքի բարելավում՝ նվազագույն թեփոտմամբ։',
+              steps: [
+                'Մաշկի յուղազերծում և pH հավասարակշռում',
+                'Թթվային/կենսաբանական կազմի վերահսկվող կիրառում',
+                'Չեզոքացում, վերականգնող կրեմ և արևապաշտպան պաշտպանություն'
+              ],
+              downtime: '1–3 օր · թեթև չորություն կամ նուրբ թեփոտում',
+              aftercare: 'Պարտադիր SPF 50+ ամեն օր և խուսափել սկրաբներից 7 օր։',
+              contraindications: 'Արևային այրվածք, ակտիվ հերպես կամ վերջերս կատարված ագրեսիվ պրոցեդուրաներ։'
+            }
+          ]
+        },
+        journalSection: {
+          tag: 'Կրթական Հոդվածներ',
+          title: 'Մաշկի Խնամքի և Էսթետիկայի Բլոգ',
+          subtitle: 'Պարզ ու մասնագիտական նյութեր մաշկի պատնեշի, ակտիվ բաղադրիչների և պրոցեդուրաներին պատրաստվելու մասին։',
+          readArticleBtn: 'Կարդալ Հոդվածը',
+          posts: [
+            {
+              id: 'skin-barrier-signs',
+              tag: 'Մաշկի Պատնեշ',
+              readTime: '4 րոպե ընթերցում',
+              title: 'Ինչպես ճանաչել վնասված մաշկային պատնեշը և ինչից սկսել վերականգնումը',
+              excerpt: 'Երբ մաշկը ձգվում է, կարմրում է քսուքից հետո և դառնում անկանխատեսելի, խնդիրը հաճախ ավելորդ ակտիվներն են։',
+              paragraphs: [
+                'Մաշկի եղջերային շերտը գործում է ինչպես պաշտպանիչ պատ՝ պահելով խոնավությունը ներսում և արգելակելով գրգռիչները դրսից։ Երբ թթուները, ռետինոիդները կամ հաճախակի մաքրումները գերազանցում են մաշկի հարմարվողականության շեմը, առաջանում է այրոց, թեփոտում և զգայունություն։',
+                'Առաջին 10–14 օրվա ընթացքում ամենաարդյունավետ քայլը պարզեցումն է․ մեղմ մաքրող միջոց, կերամիդներով հարուստ խոնավացնող կրեմ և ամենօրյա արևապաշտպան քսուք՝ առանց բազմաշերտ շիճուկների կուտակման։'
+              ],
+              takeaway: 'Եթե մաշկը մշտապես գրգռվում է նույնիսկ չեզոք միջոցներից, նախ վերականգնեք պատնեշը՝ նոր միայն անցեք ակտիվ կորեկցիային։',
+              relatedServiceId: 'barrier-facial'
+            },
+            {
+              id: 'retinol-vs-hydration',
+              tag: 'Տնային Խնամք',
+              readTime: '5 րոպե ընթերցում',
+              title: 'Ռետինոիդներ և խոնավացում․ ինչպես խուսափել չորությունից և թեփոտումից',
+              excerpt: 'Աստիճանական ներմուծումը և ճիշտ հերթականությունը թույլ են տալիս ստանալ արդյունք առանց մաշկի սթրեսի։',
+              paragraphs: [
+                'Ռետինոիդները արդյունավետ են բջջային նորացման և մաշկի կառուցվածքի բարելավման համար, սակայն շտապողականության դեպքում առաջացնում են չորություն և կարմրություն։ Սկսեք շաբաթական 2 երեկոյից՝ փոքր քանակությամբ։',
+                '«Սենդվիչ» մեթոդը՝ խոնավացնող քսուքի բարակ շերտ, ռետինոիդ և կրկին խոնավացնող շերտ, օգնում է ավելի մեղմ հարմարվել, իսկ առավոտյան SPF 50+-ը պարտադիր է։'
+              ],
+              takeaway: 'Հաճախականությունն ու հաստատունությունը ավելի կարևոր են, քան բարձր տոկոսայնությունը։',
+              relatedServiceId: 'diag-consult'
+            },
+            {
+              id: 'before-injectables',
+              tag: 'Նախապատրաստում',
+              readTime: '4 րոպե ընթերցում',
+              title: 'Ինչպես պատրաստվել կենսաակտիվացման և ներարկային պրոցեդուրաներին',
+              excerpt: 'Կարճ նախապատրաստական քայլերը նվազեցնում են կապտուկների և այտուցների հավանականությունը։',
+              paragraphs: [
+                'Այցից 2–3 օր առաջ ցանկալի է բացառել ալկոհոլը, ինտենսիվ շոգ վարժությունները և համաձայնեցնել բժշկի հետ արյունը նոսրացնող կամ որոշ հավելումների ընդունումը։',
+                'Պրոցեդուրայի օրը եկեք մաքուր մաշկով և տեղեկացրեք բժշկին ցանկացած վերջին հիվանդության կամ դեղորայքի մասին։'
+              ],
+              takeaway: 'Ճիշտ նախապատրաստումը և հանգիստ առաջին երկու օրերը զգալիորեն հեշտացնում են վերականգնումը։',
+              relatedServiceId: 'biorevitalization'
+            },
+            {
+              id: 'sunscreen-daily-habit',
+              tag: 'Կանխարգելում',
+              readTime: '3 րոպե ընթերցում',
+              title: 'Ինչու է SPF-ը կարևոր նույնիսկ ամպամած կամ ձմեռային օրերին',
+              excerpt: 'Ուլտրամանուշակագույն ճառագայթների մի մասը թափանցում է ամպերի միջով և ազդում պիգմենտացիայի ու կոլագենի վրա։',
+              paragraphs: [
+                'Արևապաշտպան միջոցը պաշտպանում է ոչ միայն արևայրուքից, այլև պիգմենտային բծերի խորացումից և պրոցեդուրաներից հետո մաշկի գերզգայունությունից։',
+                'Ընտրեք կառուցվածք, որը հարմար է ձեր մաշկի տիպին, որպեսզի օգտագործեք այն ամեն օր՝ առանց տհաճ զգացողության։'
+              ],
+              takeaway: 'Ամենօրյա SPF-ը ամենաարդյունավետ ներդրումն է մաշկի երկարաժամկետ որակի մեջ։',
+              relatedServiceId: 'gentle-peel'
+            }
+          ]
+        },
+        hoursSection: {
+          tag: 'Ընդունելության Ժամեր',
+          title: 'Աշխատանքային Ժամանակացույց՝ Ըստ Գրանցման',
+          desc: 'Ընդունելությունները կազմակերպվում են նախնական գրանցմամբ՝ ապահովելով հանգիստ միջավայր և բավարար ժամանակ յուրաքանչյուր այցելուի համար։',
+          rows: [
+            { day: 'Երկուշաբթի – Ուրբաթ', time: '10:00 – 19:30' },
+            { day: 'Շաբաթ', time: '10:30 – 17:00' },
+            { day: 'Կիրակի', time: 'Փակ է' }
+          ],
+          addressLine: 'Ամիրյան փողոց 18, սրահ 4A, Երևան',
+          phoneLine: '+374 (10) 54-82-19',
+          consultBadge: 'Առաջին Այցելուների Համար',
+          consultTitle: 'Վստահ չե՞ք՝ որ պրոցեդուրան է հարմար ձեր մաշկին',
+          consultDesc: 'Սկսեք 30 րոպեանոց ախտորոշիչ խորհրդատվությունից և խնամքի վերլուծությունից՝ նախքան պրոցեդուրա ընտրելը։',
+          consultBtn: 'Ամրագրել Խորհրդատվություն'
+        },
+        footer: {
+          brand: 'Դոկտոր Անի Սարգսյան · Aura Skin & Aesthetic Studio',
+          tagline: 'Անհատական կոսմետոլոգիա, մաշկի պատնեշի վերականգնում և նուրբ էսթետիկ խնամք Երևանի կենտրոնում։',
+          addressLabel: 'Ստուդիայի Հասցե',
+          addressValue: 'Ամիրյան փողոց 18, սրահ 4A, Երևան',
+          landmarkValue: 'Կենտրոն վարչական շրջան · Հանգիստ բակային մուտք',
+          contactLabel: 'Կապ և Աշխատանքային Ժամեր',
+          hoursSummary: 'Երկ–Շբթ · Նախնական գրանցմամբ',
+          socialLabel: 'Մասնագետի Սոցիալական Էջերը',
+          mapTitle: 'Aura Skin Studio · Google Քարտեզ',
+          openMaps: 'Բացել Google Քարտեզում',
+          mapPinText: 'Ամիրյան փ. 18, սրահ 4A',
+          legal: 'Դոկտոր Անի Սարգսյան · Կոսմետոլոգիական ցուցադրական նախագիծ',
+          disclaimer: 'Օրինակելի տվյալներ, գներ և ժամանակացույց՝ ցուցադրման նպատակով'
+        },
+        modals: {
+          stepsHeading: 'Պրոցեդուրայի Քայլերը',
+          downtimeHeading: 'Վերականգնում',
+          aftercareHeading: 'Խնամք Այցից Հետո',
+          contraLabel: 'Նախազգուշացումներ. ',
+          closeBtn: 'Փակել',
+          bookTreatmentBtn: 'Ամրագրել Այս Պրոցեդուրան',
+          takeawayHeading: 'Մասնագետի Հիմնական Միտքը',
+          backToJournalBtn: 'Վերադառնալ Բլոգ',
+          bookRelatedBtn: 'Ամրագրել Խորհրդատվություն',
+          bookingBadge: 'Առցանց Հայտ',
+          bookingTitle: 'Ամրագրել Այցը',
+          bookingSub: 'Ընտրեք ծառայությունը, նախընտրելի օրը և ժամային միջակայքը։',
+          labelService: 'Ծառայություն կամ Խորհրդատվություն',
+          labelDate: 'Նախընտրելի Օր',
+          labelSlot: 'Ժամային Միջակայք',
+          labelName: 'Ձեր Անունը',
+          labelPhone: 'Հեռախոս կամ Մեսենջեր',
+          labelNotes: 'Նշումներ Մաշկի Վերաբերյալ (Ըստ ցանկության)',
+          placeholderName: 'Նարինե Պետրոսյան',
+          placeholderPhone: '+374 91 00 00 00',
+          placeholderNotes: 'Զգայունություն, ընթացիկ քսուքներ կամ նպատակներ...',
+          submitBooking: 'Հաստատել Հայտը',
+          confirmBadge: 'Հայտը Գրանցված Է',
+          confirmTitle: 'Այցի Հայտը Պատրաստ Է',
+          confirmSummary: 'Ձեր հայտը ձևակերպվել է։ Կլինիկայի ադմինիստրատորը կկապնվի՝ հաստատելու ճշգրիտ ժամը։',
+          bookAnother: 'Նոր Հայտ Կազմել'
+        }
+      },
+
+      en: {
+        pageTitle: 'Dr. Ani Sargsyan — Clinical Cosmetologist & Aesthetic Specialist',
+        brandTitle: 'Dr. Ani Sargsyan',
+        brandClinic: 'Aura Skin & Aesthetic Studio',
+        nav: {
+          about: 'About',
+          treatments: 'Treatments',
+          journal: 'Skin Journal',
+          hours: 'Hours & Location',
+          bookShort: 'Book Visit',
+          bookFull: 'Book Appointment'
+        },
+        hero: {
+          badge: 'Clinical Cosmetology & Skin Longevity',
+          title: 'Natural, Luminous Skin Guided by Clinical Precision',
+          subtitle: 'Dr. Ani Sargsyan, MD combines dermatological diagnostics, gentle barrier-first protocols, and subtle aesthetic refinement to help skin stay calm, healthy, and radiant at every age.',
+          ctaPrimary: 'Book Consultation',
+          ctaSecondary: 'Explore Treatments',
+          followLabel: 'Follow Dr. Ani:',
+          cardName: 'Dr. Ani Sargsyan, MD',
+          cardRole: 'Dermatology & Clinical Cosmetology',
+          cardBadge: 'Accepting Clients',
+          metrics: [
+            { value: '8+ Yrs', label: 'Clinical Practice' },
+            { value: '2,400+', label: 'Skin Sessions' },
+            { value: '1:1', label: 'Tailored Plans' }
+          ]
+        },
+        about: {
+          tag: 'About the Specialist',
+          title: 'Evidence-Led Care That Respects Your Skin Barrier',
+          desc: 'Every treatment starts with an unhurried skin assessment, hydration and sensitivity mapping, and a realistic plan tailored to your lifestyle—never aggressive shortcuts or over-filled results.',
+          pillars: [
+            {
+              title: 'Assessment Before Procedure',
+              desc: 'We evaluate barrier integrity, phototype, and current home routines before choosing a single active or device.'
+            },
+            {
+              title: 'Subtle, Balanced Outcomes',
+              desc: 'Focused on tissue quality, hydration comfort, and natural facial expression rather than over-correction.'
+            },
+            {
+              title: 'Clear Post-Care Guidance',
+              desc: 'Every session includes realistic recovery expectations and simple home-care steps to prevent irritation.'
+            }
+          ]
+        },
+        treatmentsSection: {
+          tag: 'Services & Base Pricing',
+          title: 'Signature Aesthetic Protocols',
+          subtitle: 'Click any treatment to open its detailed protocol pop-up with session steps, downtime, aftercare, and booking.',
+          categories: {
+            all: 'All',
+            facial: 'Facial & Barrier',
+            revital: 'Biorevitalization',
+            peel: 'Peels & Renewal'
+          },
+          detailsBtn: 'View Protocol & Details',
+          bookBtn: 'Book',
+          durationUnit: 'min',
+          items: [
+            {
+              id: 'diag-consult',
+              category: 'facial',
+              title: 'Diagnostic Skin Consultation',
+              duration: 30,
+              price: '$45',
+              shortDesc: 'Comprehensive skin assessment, sensitivity review, and a structured step-by-step care plan.',
+              steps: [
+                'Hydration, sensitivity, and pigmentation evaluation',
+                'Audit of current cleansers, actives, and SPF routine',
+                'Clear treatment roadmap and home-care recommendations'
+              ],
+              downtime: 'Zero downtime',
+              aftercare: 'Resume normal daily routine immediately.',
+              contraindications: 'None; ideal starting point for first-time visits.'
+            },
+            {
+              id: 'barrier-facial',
+              category: 'facial',
+              title: 'Barrier Repair Calming Facial',
+              duration: 60,
+              price: '$85',
+              shortDesc: 'Soothing, lipid-replenishing treatment designed for reactive, dry, or over-exfoliated skin.',
+              steps: [
+                'Gentle non-stripping cleanse and calm prep',
+                'Ceramide, panthenol, and calming peptide infusion',
+                'Cooling alginate mask and soothing LED light therapy'
+              ],
+              downtime: '0 days · skin feels calm and supple',
+              aftercare: 'Avoid saunas, steam rooms, and strong acids for 24 hours.',
+              contraindications: 'Active skin infection or acute inflammatory flare in the treatment zone.'
+            },
+            {
+              id: 'hydra-glow',
+              category: 'facial',
+              title: 'Deep Hydration & Glow Facial',
+              duration: 55,
+              price: '$95',
+              shortDesc: 'Painless pore refinement and multi-layer hydration for dull, dehydrated complexions.',
+              steps: [
+                'Gentle enzymatic softening and suction pore clearing',
+                'Hyaluronic and antioxidant serum delivery',
+                'Finishing barrier balm and broad-spectrum SPF 50+'
+              ],
+              downtime: '0–1 day · mild transient flush possible',
+              aftercare: 'Apply daily moisturizer and broad-spectrum sunscreen.',
+              contraindications: 'Open wounds, active cold sores, or known ingredient sensitivity.'
+            },
+            {
+              id: 'biorevitalization',
+              category: 'revital',
+              title: 'Biorevitalization (Hyaluronic Deep Hydration)',
+              duration: 45,
+              price: '$145',
+              shortDesc: 'Targeted intradermal hydration to support skin elasticity, smoothness, and fine dehydration lines.',
+              steps: [
+                'Topical numbing cream application (20–25 minutes)',
+                'Precision micro-injections of stabilized hyaluronic acid',
+                'Antiseptic finish and calming post-procedure care'
+              ],
+              downtime: '1–2 days · small micro-papules at injection points',
+              aftercare: 'Avoid intense workouts, heat, and alcohol for 48 hours.',
+              contraindications: 'Pregnancy, breastfeeding, bleeding disorders, or local infection.'
+            },
+            {
+              id: 'polynucleotides',
+              category: 'revital',
+              title: 'Polynucleotide Tissue Renewal',
+              duration: 45,
+              price: '$165',
+              shortDesc: 'Regenerative protocol to improve skin texture, resilience, and delicate under-eye appearance.',
+              steps: [
+                'Aseptic skin prep and comfort anesthesia',
+                'Micro-droplet delivery of polynucleotide complex',
+                'Soothing recovery balm application'
+              ],
+              downtime: '1–2 days · minor puffiness or pinpoint marks',
+              aftercare: 'Avoid direct sun exposure and retinoids for 3 days.',
+              contraindications: 'Pregnancy, lactation, active autoimmune flare, or antibiotic course.'
+            },
+            {
+              id: 'gentle-peel',
+              category: 'peel',
+              title: 'Gentle Bio-Peel & Tone Refinement',
+              duration: 40,
+              price: '$80',
+              shortDesc: 'Controlled resurfacing to brighten uneven tone and refine texture without harsh peeling.',
+              steps: [
+                'Degreasing cleanse and skin pH balancing',
+                'Timed application of gentle organic/bio-peel formula',
+                'Neutralization, recovery cream, and SPF 50+ shield'
+              ],
+              downtime: '1–3 days · mild dryness or light flaking',
+              aftercare: 'Wear SPF 50+ daily and skip scrubs for 7 days.',
+              contraindications: 'Sunburn, active herpes, or recent aggressive resurfacing.'
+            }
+          ]
+        },
+        journalSection: {
+          tag: 'Educational Notes',
+          title: 'Skincare & Aesthetic Journal',
+          subtitle: 'Clear, practical articles on skin barrier recovery, active ingredients, and preparing for treatments.',
+          readArticleBtn: 'Read Article',
+          posts: [
+            {
+              id: 'skin-barrier-signs',
+              tag: 'Skin Barrier',
+              readTime: '4 min read',
+              title: 'How to Spot a Compromised Skin Barrier—and Where to Start Recovery',
+              excerpt: 'When skin stings after basic creams or looks unpredictably reactive, layering more actives usually backfires.',
+              paragraphs: [
+                'Your stratum corneum acts like a protective wall, locking in hydration while keeping irritants out. When acids, retinoids, or harsh cleansers push past your tolerance threshold, tightness, redness, and flaking follow.',
+                'For the first 10–14 days, simplify: use a gentle non-foaming cleanser, a ceramide-rich moisturizer, and daily sunscreen while pausing strong exfoliants.'
+              ],
+              takeaway: 'Calm, resilient skin responds far better to active treatments than inflamed or over-exfoliated skin.',
+              relatedServiceId: 'barrier-facial'
+            },
+            {
+              id: 'retinol-vs-hydration',
+              tag: 'Home Routine',
+              readTime: '5 min read',
+              title: 'Retinoids & Hydration: Building Tolerance Without Peeling',
+              excerpt: 'Gradual frequency and smart layering help you stay consistent without turning your routine into a chore.',
+              paragraphs: [
+                'Retinoids support cellular turnover and smoother texture over time, but starting too frequently often leads to unnecessary irritation.',
+                'Begin twice a week at night using a pea-sized amount—optionally buffered between thin layers of moisturizer—and apply broad-spectrum SPF every morning.'
+              ],
+              takeaway: 'Consistency over months beats high-strength irritation in week one.',
+              relatedServiceId: 'diag-consult'
+            },
+            {
+              id: 'before-injectables',
+              tag: 'Preparation',
+              readTime: '4 min read',
+              title: 'Preparing for Biorevitalization & Injectable Skin Treatments',
+              excerpt: 'A few thoughtful prep habits help minimize bruising and keep recovery smooth.',
+              paragraphs: [
+                'For 48–72 hours before your visit, avoid alcohol and heavy heat exposure, and confirm any blood-thinning medications or supplements with your clinician.',
+                'Arrive with clean skin and share any recent illnesses or dental/medical procedures during your check-in.'
+              ],
+              takeaway: 'Good preparation and two calm post-visit days make a noticeable difference in comfort.',
+              relatedServiceId: 'biorevitalization'
+            },
+            {
+              id: 'sunscreen-daily-habit',
+              tag: 'Prevention',
+              readTime: '3 min read',
+              title: 'Why Daily SPF Still Matters on Cloudy or Cool Days',
+              excerpt: 'UV exposure contributes to uneven pigment and collagen breakdown year-round, not just at the beach.',
+              paragraphs: [
+                'Even when skies look overcast, UV radiation reaches the skin and can darken existing spots or prolong post-treatment sensitivity.',
+                'Choose a formula whose finish you genuinely enjoy wearing every morning so protection becomes effortless.'
+              ],
+              takeaway: 'Daily sunscreen is the simplest habit that protects every other skincare investment you make.',
+              relatedServiceId: 'gentle-peel'
+            }
+          ]
+        },
+        hoursSection: {
+          tag: 'Clinic Schedule',
+          title: 'Calm, By-Appointment Studio Hours',
+          desc: 'Appointments are spaced thoughtfully so each patient receives unhurried consultation, preparation, and post-care guidance.',
+          rows: [
+            { day: 'Monday – Friday', time: '10:00 – 19:30' },
+            { day: 'Saturday', time: '10:30 – 17:00' },
+            { day: 'Sunday', time: 'Closed' }
+          ],
+          addressLine: '18 Amiryan Street, Suite 4A, Yerevan',
+          phoneLine: '+374 (10) 54-82-19',
+          consultBadge: 'First-Time Patients',
+          consultTitle: 'Not Sure Which Treatment Fits Your Skin?',
+          consultDesc: 'Start with a 30-minute diagnostic skin consultation and home-care review before choosing a treatment.',
+          consultBtn: 'Schedule Skin Consultation'
+        },
+        footer: {
+          brand: 'Dr. Ani Sargsyan · Aura Skin & Aesthetic Studio',
+          tagline: 'Personalized cosmetology, skin barrier restoration, and subtle aesthetic care in central Yerevan.',
+          addressLabel: 'Studio Address',
+          addressValue: '18 Amiryan Street, Suite 4A, Yerevan',
+          landmarkValue: 'Kentron district · Quiet courtyard entrance',
+          contactLabel: 'Direct Contact & Hours',
+          hoursSummary: 'Mon–Sat · By appointment',
+          socialLabel: 'Specialist Social Media',
+          mapTitle: 'Aura Skin Studio · Google Map',
+          openMaps: 'Open in Google Maps',
+          mapPinText: '18 Amiryan St, Suite 4A',
+          legal: 'Dr. Ani Sargsyan · Illustrative cosmetology case study',
+          disclaimer: 'Sample clinical notes, pricing & schedules for demonstration'
+        },
+        modals: {
+          stepsHeading: 'Session Steps',
+          downtimeHeading: 'Recovery & Downtime',
+          aftercareHeading: 'Post-Care Notes',
+          contraLabel: 'Precautions: ',
+          closeBtn: 'Close',
+          bookTreatmentBtn: 'Book This Treatment',
+          takeawayHeading: 'Key Specialist Takeaway',
+          backToJournalBtn: 'Back to Journal',
+          bookRelatedBtn: 'Book Related Consultation',
+          bookingBadge: 'Online Request',
+          bookingTitle: 'Book Your Appointment',
+          bookingSub: 'Select a treatment, preferred day, and time window.',
+          labelService: 'Treatment or Consultation',
+          labelDate: 'Preferred Date',
+          labelSlot: 'Time Window',
+          labelName: 'Your Name',
+          labelPhone: 'Phone or Messenger',
+          labelNotes: 'Skin Notes (Optional)',
+          placeholderName: 'Narine Petrosyan',
+          placeholderPhone: '+374 91 00 00 00',
+          placeholderNotes: 'Sensitivity, current products, or goals...',
+          submitBooking: 'Confirm Request',
+          confirmBadge: 'Request Logged',
+          confirmTitle: 'Appointment Request Prepared',
+          confirmSummary: 'Your request has been recorded. Our studio coordinator will reach out to confirm your exact time.',
+          bookAnother: 'Create Another Request'
+        }
+      },
+
+      ru: {
+        pageTitle: 'Д-р Ани Саргсян — Врач-Косметолог и Эстетист',
+        brandTitle: 'Д-р Ани Саргсян',
+        brandClinic: 'Aura Skin & Aesthetic Studio',
+        nav: {
+          about: 'О враче',
+          treatments: 'Услуги',
+          journal: 'Блог',
+          hours: 'Часы и Адрес',
+          bookShort: 'Запись',
+          bookFull: 'Записаться'
+        },
+        hero: {
+          badge: 'Клиническая Косметология и Здоровье Кожи',
+          title: 'Естественное Сияние Кожи с Клинической Точностью',
+          subtitle: 'Д-р Ани Саргсян объединяет диагностику кожи, бережное восстановление защитного барьера и деликатный эстетический подход для спокойного и ухоженного результата.',
+          ctaPrimary: 'Записаться на Консультацию',
+          ctaSecondary: 'Смотреть Услуги',
+          followLabel: 'Соцсети специалиста:',
+          cardName: 'Д-р Ани Саргсян, MD',
+          cardRole: 'Дерматология и Клиническая Косметология',
+          cardBadge: 'Ведёт приём',
+          metrics: [
+            { value: '8+ лет', label: 'Практики' },
+            { value: '2 400+', label: 'Процедур' },
+            { value: '1:1', label: 'План ухода' }
+          ]
+        },
+        about: {
+          tag: 'Подход Специалиста',
+          title: 'Доказательный Уход с Уважением к Барьеру Кожи',
+          desc: 'Каждый приём начинается с внимательного осмотра кожи, оценки увлажнённости и чувствительности и составления реалистичного плана — без агрессивных крайностей.',
+          pillars: [
+            {
+              title: 'Диагностика До Процедуры',
+              desc: 'Оцениваем состояние барьера, фототип и домашний уход, прежде чем подобрать процедуру или актив.'
+            },
+            {
+              title: 'Деликатный Баланс',
+              desc: 'Фокус на качестве кожи, комфортном увлажнении и сохранении естественной мимики.'
+            },
+            {
+              title: 'Понятный Постуход',
+              desc: 'Даём чёткие рекомендации по восстановлению и домашнему уходу без лишних сложностей.'
+            }
+          ]
+        },
+        treatmentsSection: {
+          tag: 'Услуги и Базовые Цены',
+          title: 'Эстетические Протоколы',
+          subtitle: 'Нажмите на услугу, чтобы открыть всплывающее окно с этапами процедуры, восстановлением и записью.',
+          categories: {
+            all: 'Все',
+            facial: 'Лицо и Барьер',
+            revital: 'Биоревитализация',
+            peel: 'Пилинги и Обновление'
+          },
+          detailsBtn: 'Протокол и Подробности',
+          bookBtn: 'Записаться',
+          durationUnit: 'мин',
+          items: [
+            {
+              id: 'diag-consult',
+              category: 'facial',
+              title: 'Диагностическая Консультация Косметолога',
+              duration: 30,
+              price: '4 000 ₽',
+              shortDesc: 'Оценка состояния кожи, разбор чувствительности и составление пошагового плана ухода.',
+              steps: [
+                'Оценка увлажнённости, чувствительности и пигментации',
+                'Разбор текущего очищения, активов и SPF-защиты',
+                'Подбор плана процедур и базового домашнего ухода'
+              ],
+              downtime: 'Без периода восстановления',
+              aftercare: 'Можно сразу вернуться к обычным делам.',
+              contraindications: 'Противопоказаний нет; подходит для первого знакомства.'
+            },
+            {
+              id: 'barrier-facial',
+              category: 'facial',
+              title: 'Восстанавливающий Уход за Барьером Кожи',
+              duration: 60,
+              price: '7 500 ₽',
+              shortDesc: 'Успокаивающая процедура для сухой, раздражённой или перегруженной активами кожи.',
+              steps: [
+                'Мягкое очищение без пересушивания',
+                'Нанесение сывороток с керамидами и пантенолом',
+                'Успокаивающая маска и LED-терапия'
+              ],
+              downtime: '0 дней · кожа спокойная и увлажнённая',
+              aftercare: 'Избегайте сауны, бани и кислот в течение 24 часов.',
+              contraindications: 'Активное воспаление или инфекция кожи в зоне воздействия.'
+            },
+            {
+              id: 'hydra-glow',
+              category: 'facial',
+              title: 'Глубокое Увлажнение и Сияние Кожи',
+              duration: 55,
+              price: '8 200 ₽',
+              shortDesc: 'Комфортное очищение и интенсивное увлажнение для тусклой и обезвоженной кожи.',
+              steps: [
+                'Мягкая подготовка и деликатное очищение пор',
+                'Введение гиалуроновых и антиоксидантных сывороток',
+                'Завершающий крем и защита SPF 50+'
+              ],
+              downtime: '0–1 день · возможно лёгкое покраснение',
+              aftercare: 'Используйте увлажняющий крем и SPF каждое утро.',
+              contraindications: 'Повреждения кожи, герпес в активной стадии или непереносимость компонентов.'
+            },
+            {
+              id: 'biorevitalization',
+              category: 'revital',
+              title: 'Биоревитализация (Глубокое Увлажнение)',
+              duration: 45,
+              price: '12 500 ₽',
+              shortDesc: 'Интрадермальное увлажнение для повышения эластичности, гладкости и тонуса кожи.',
+              steps: [
+                'Аппликационная анестезия (20–25 минут)',
+                'Микроинъекции стабилизированной гиалуроновой кислоты',
+                'Антисептическая обработка и успокаивающий уход'
+              ],
+              downtime: '1–2 дня · небольшие папулы в местах введения',
+              aftercare: 'Исключите тренировки, баню и алкоголь на 48 часов.',
+              contraindications: 'Беременность, лактация, нарушения свёртываемости, воспаления.'
+            },
+            {
+              id: 'polynucleotides',
+              category: 'revital',
+              title: 'Полинуклеотидная Терапия Восстановления',
+              duration: 45,
+              price: '14 000 ₽',
+              shortDesc: 'Поддержка регенерации и плотности кожи, включая деликатную зону вокруг глаз.',
+              steps: [
+                'Антисептическая подготовка и обезболивание',
+                'Деликатное введение комплекса полинуклеотидов',
+                'Нанесение восстанавливающего бальзама'
+              ],
+              downtime: '1–2 дня · лёгкая отёчность или точечные следы',
+              aftercare: 'Не загорайте и не используйте ретиноиды 3 дня.',
+              contraindications: 'Беременность, ГВ, обострение аутоиммунных состояний, курс антибиотиков.'
+            },
+            {
+              id: 'gentle-peel',
+              category: 'peel',
+              title: 'Мягкий Биопилинг и Выравнивание Тона',
+              duration: 40,
+              price: '6 800 ₽',
+              shortDesc: 'Деликатное обновление для ровного тона и гладкости без выраженного шелушения.',
+              steps: [
+                'Очищение и выравнивание pH кожи',
+                'Контролируемое нанесение мягкого пилингового состава',
+                'Нейтрализация, восстанавливающий крем и SPF 50+'
+              ],
+              downtime: '1–3 дня · лёгкая сухость или мелкое шелушение',
+              aftercare: 'Обязательный SPF 50+ днём и отказ от скрабов на 7 дней.',
+              contraindications: 'Солнечный ожог, активный герпес или недавние агрессивные процедуры.'
+            }
+          ]
+        },
+        journalSection: {
+          tag: 'Полезные Статьи',
+          title: 'Блог о Коже и Эстетике',
+          subtitle: 'Практические заметки о защитном барьере кожи, домашних активах и подготовке к визиту.',
+          readArticleBtn: 'Читать Статью',
+          posts: [
+            {
+              id: 'skin-barrier-signs',
+              tag: 'Барьер Кожи',
+              readTime: '4 мин чтения',
+              title: 'Как понять, что повреждён барьер кожи, и с чего начать восстановление',
+              excerpt: 'Когда привычный крем вызывает пощипывание, а кожа стала чувствительной, чаще всего нужно упростить уход.',
+              paragraphs: [
+                'Роговой слой удерживает влагу внутри и защищает от внешних раздражителей. При избытке кислот, ретиноидов или жёсткого очищения появляются сухость, стянутость и покраснение.',
+                'На 10–14 дней оставьте базу: мягкое умывание, крем с керамидами и ежедневный SPF, отложив интенсивные активы.'
+              ],
+              takeaway: 'Спокойный барьер — основа любого эффективного и безопасного ухода.',
+              relatedServiceId: 'barrier-facial'
+            },
+            {
+              id: 'retinol-vs-hydration',
+              tag: 'Домашний Уход',
+              readTime: '5 мин чтения',
+              title: 'Ретиноиды и увлажнение: как вводить активы без шелушения',
+              excerpt: 'Постепенность и правильная последовательность помогают избежать раздражения.',
+              paragraphs: [
+                'Ретиноиды улучшают обновление клеток и текстуру кожи, но резкий старт часто вызывает дискомфорт.',
+                'Начинайте с 2 вечеров в неделю, при необходимости нанося тонкий слой увлажняющего крема до и после, а утром обязательно используйте SPF.'
+              ],
+              takeaway: 'Регулярность на дистанции важнее высокой концентрации с первого дня.',
+              relatedServiceId: 'diag-consult'
+            },
+            {
+              id: 'before-injectables',
+              tag: 'Подготовка',
+              readTime: '4 мин чтения',
+              title: 'Как подготовиться к биоревитализации и инъекционным процедурам',
+              excerpt: 'Простые шаги до визита помогают снизить риск синяков и отёчности.',
+              paragraphs: [
+                'За 2–3 дня до приёма избегайте алкоголя и перегрева, а также заранее обсудите с врачом принимаемые препараты и добавки.',
+                'Приходите с чистой кожей и предупредите специалиста о любых изменениях самочувствия.'
+              ],
+              takeaway: 'Грамотная подготовка и спокойные первые дни делают восстановление комфортнее.',
+              relatedServiceId: 'biorevitalization'
+            },
+            {
+              id: 'sunscreen-daily-habit',
+              tag: 'Профилактика',
+              readTime: '3 мин чтения',
+              title: 'Зачем нужен SPF в пасмурную и прохладную погоду',
+              excerpt: 'Ультрафиолет влияет на пигментацию и фотостарение круглый год, а не только летом.',
+              paragraphs: [
+                'Часть ультрафиолетового излучения проходит сквозь облака и способна усиливать пигментацию или чувствительность кожи после процедур.',
+                'Подберите комфортную текстуру, которую приятно наносить каждое утро.'
+              ],
+              takeaway: 'Ежедневный SPF защищает результат всех остальных этапов ухода.',
+              relatedServiceId: 'gentle-peel'
+            }
+          ]
+        },
+        hoursSection: {
+          tag: 'График Приёма',
+          title: 'Спокойный Приём по Предварительной Записи',
+          desc: 'Мы выделяем достаточно времени на каждого пациента — для осмотра, процедуры и подробных рекомендаций.',
+          rows: [
+            { day: 'Понедельник – Пятница', time: '10:00 – 19:30' },
+            { day: 'Суббота', time: '10:30 – 17:00' },
+            { day: 'Воскресенье', time: 'Выходной' }
+          ],
+          addressLine: 'ул. Амиряна, 18, офис 4A, Ереван',
+          phoneLine: '+374 (10) 54-82-19',
+          consultBadge: 'Первичный Приём',
+          consultTitle: 'Не уверены, какая процедура подойдёт вашей коже?',
+          consultDesc: 'Начните с 30-минутной консультации и разбора ухода, чтобы выбрать оптимальный вариант.',
+          consultBtn: 'Записаться на Консультацию'
+        },
+        footer: {
+          brand: 'Д-р Ани Саргсян · Aura Skin & Aesthetic Studio',
+          tagline: 'Индивидуальная косметология, восстановление барьера кожи и деликатный эстетический уход в центре Еревана.',
+          addressLabel: 'Адрес Студии',
+          addressValue: 'ул. Амиряна, 18, офис 4A, Ереван',
+          landmarkValue: 'Район Кентрон · Спокойный вход со двора',
+          contactLabel: 'Связь и График',
+          hoursSummary: 'Пн–Сб · По предварительной записи',
+          socialLabel: 'Социальные Сети Специалиста',
+          mapTitle: 'Aura Skin Studio · Google Карта',
+          openMaps: 'Открыть в Google Картах',
+          mapPinText: 'ул. Амиряна, 18, офис 4A',
+          legal: 'Д-р Ани Саргсян · Демонстрационный проект косметолога',
+          disclaimer: 'Примерные данные, цены и расписание для демонстрации'
+        },
+        modals: {
+          stepsHeading: 'Этапы Процедуры',
+          downtimeHeading: 'Восстановление',
+          aftercareHeading: 'Рекомендации После',
+          contraLabel: 'Меры предосторожности: ',
+          closeBtn: 'Закрыть',
+          bookTreatmentBtn: 'Записаться на Процедуру',
+          takeawayHeading: 'Главный Вывод Специалиста',
+          backToJournalBtn: 'Назад в Блог',
+          bookRelatedBtn: 'Записаться на Консультацию',
+          bookingBadge: 'Онлайн-Заявка',
+          bookingTitle: 'Запись на Приём',
+          bookingSub: 'Выберите услугу, удобную дату и время.',
+          labelService: 'Услуга или Консультация',
+          labelDate: 'Предпочтительная Дата',
+          labelSlot: 'Время',
+          labelName: 'Ваше Имя',
+          labelPhone: 'Телефон или Мессенджер',
+          labelNotes: 'Заметки о Коже (Необязательно)',
+          placeholderName: 'Нарине Петросян',
+          placeholderPhone: '+374 91 00 00 00',
+          placeholderNotes: 'Чувствительность, текущий уход или пожелания...',
+          submitBooking: 'Отправить Заявку',
+          confirmBadge: 'Заявка Сохранена',
+          confirmTitle: 'Заявка на Запись Сформирована',
+          confirmSummary: 'Ваша заявка оформлена. Администратор свяжется с вами для подтверждения удобного времени.',
+          bookAnother: 'Оформить Ещё Одну Заявку'
+        }
+      }
+    };
+
+    let currentLang = 'en';
+    let activeCategory = 'all';
+    let activeTreatmentId = null;
+    let activeBlogId = null;
+
+    function getSocialIconSvg(type) {
+      switch (type) {
+        case 'instagram':
+          return '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>';
+        case 'telegram':
+          return '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>';
+        case 'whatsapp':
+          return '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>';
+        case 'tiktok':
+          return '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>';
+        default:
+          return '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>';
+      }
+    }
+
+    function renderSocialLinks() {
+      const lightClass = 'w-9 h-9 rounded-full bg-white hover:bg-[#F3E8E4] border border-[#C89D7C]/60 text-[#231919] hover:text-[#7A2E3A] flex items-center justify-center shadow-2xs transition-colors';
+      const darkClass = 'w-9 h-9 rounded-full bg-white/10 hover:bg-[#7A2E3A] border border-[#C89D7C]/35 text-white flex items-center justify-center transition-colors';
+
+      const markupLight = SPECIALIST_LINKS.socials
+        .map(
+          (s) => `<a href="${s.url}" target="_blank" rel="noopener noreferrer" aria-label="${s.name}" title="${s.name}" class="${lightClass}">${getSocialIconSvg(s.icon)}</a>`
+        )
+        .join('');
+
+      const markupDark = SPECIALIST_LINKS.socials
+        .map(
+          (s) => `<a href="${s.url}" target="_blank" rel="noopener noreferrer" aria-label="${s.name}" title="${s.name}" class="${darkClass}">${getSocialIconSvg(s.icon)}</a>`
+        )
+        .join('');
+
+      document.getElementById('heroSocialRow').innerHTML = markupLight;
+      document.getElementById('mobileSocialRow').innerHTML = markupLight;
+      document.getElementById('footerSocialRow').innerHTML = markupDark;
+    }
+
+    function renderHeroAndAbout(c) {
+      document.documentElement.lang = currentLang;
+      document.getElementById('pageTitle').textContent = c.pageTitle;
+      document.getElementById('brandTitle').textContent = c.brandTitle;
+      document.getElementById('brandClinic').textContent = c.brandClinic;
+
+      document.getElementById('navAbout').textContent = c.nav.about;
+      document.getElementById('navTreatments').textContent = c.nav.treatments;
+      document.getElementById('navJournal').textContent = c.nav.journal;
+      document.getElementById('navHours').textContent = c.nav.hours;
+      document.getElementById('headerBookBtn').textContent = c.nav.bookShort;
+      document.getElementById('mobileBookBtn').textContent = c.nav.bookFull;
+
+      document.getElementById('mNavAbout').textContent = c.nav.about;
+      document.getElementById('mNavTreatments').textContent = c.nav.treatments;
+      document.getElementById('mNavJournal').textContent = c.nav.journal;
+      document.getElementById('mNavHours').textContent = c.nav.hours;
+
+      document.getElementById('heroBadge').textContent = c.hero.badge;
+      document.getElementById('heroTitle').textContent = c.hero.title;
+      document.getElementById('heroSubtitle').textContent = c.hero.subtitle;
+      document.getElementById('heroCtaPrimary').textContent = c.hero.ctaPrimary;
+      document.getElementById('heroCtaSecondary').textContent = c.hero.ctaSecondary;
+      document.getElementById('heroFollowLabel').textContent = c.hero.followLabel;
+      document.getElementById('cardDoctorName').textContent = c.hero.cardName;
+      document.getElementById('cardDoctorRole').textContent = c.hero.cardRole;
+      document.getElementById('cardAcceptingBadge').textContent = c.hero.cardBadge;
+
+      document.getElementById('heroMetrics').innerHTML = c.hero.metrics
+        .map(
+          (m) => `
+          <div>
+            <p class="font-display text-lg sm:text-xl font-semibold text-[#231919]">${m.value}</p>
+            <p class="text-[11px] text-[#6E5C5C] mt-0.5">${m.label}</p>
+          </div>
+        `
+        )
+        .join('');
+
+      document.getElementById('aboutTag').textContent = c.about.tag;
+      document.getElementById('aboutTitle').textContent = c.about.title;
+      document.getElementById('aboutDesc').textContent = c.about.desc;
+      document.getElementById('pillarsGrid').innerHTML = c.about.pillars
+        .map(
+          (p, idx) => `
+          <div class="rounded-2xl bg-[#FAF6F4] border border-[#C89D7C]/50 p-5 space-y-2">
+            <span class="inline-flex w-7 h-7 rounded-full bg-[#F3E8E4] text-[#7A2E3A] text-xs font-bold items-center justify-center">
+              0${idx + 1}
+            </span>
+            <h3 class="font-display text-lg font-semibold text-[#231919]">${p.title}</h3>
+            <p class="text-xs sm:text-sm text-[#6E5C5C] leading-relaxed">${p.desc}</p>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    function renderTreatments(c) {
+      const ts = c.treatmentsSection;
+      document.getElementById('treatmentsTag').textContent = ts.tag;
+      document.getElementById('treatmentsTitle').textContent = ts.title;
+      document.getElementById('treatmentsSubtitle').textContent = ts.subtitle;
+
+      const catKeys = ['all', 'facial', 'revital', 'peel'];
+      document.getElementById('treatmentFilters').innerHTML = catKeys
+        .map((key) => {
+          const active = activeCategory === key;
+          return `
+            <button
+              type="button"
+              data-category="${key}"
+              class="category-filter-btn min-h-[38px] rounded-full px-4 py-1.5 text-xs font-semibold border transition-colors cursor-pointer ${
+                active
+                  ? 'bg-[#7A2E3A] text-white border-[#7A2E3A]'
+                  : 'bg-white hover:bg-[#F3E8E4] text-[#231919] border-[#C89D7C]/60'
+              }"
+            >
+              ${ts.categories[key]}
+            </button>
+          `;
+        })
+        .join('');
+
+      const filtered =
+        activeCategory === 'all'
+          ? ts.items
+          : ts.items.filter((item) => item.category === activeCategory);
+
+      document.getElementById('treatmentsGrid').innerHTML = filtered
+        .map(
+          (item) => `
+          <article class="card-lift rounded-3xl bg-white border border-[#C89D7C]/55 p-5 flex flex-col justify-between gap-4 shadow-2xs">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-[#F3E8E4] text-[#7A2E3A] text-[11px] font-bold px-2.5 py-0.5">
+                  ${ts.categories[item.category]}
+                </span>
+                <span class="text-xs font-semibold text-[#6E5C5C]">${item.duration} ${ts.durationUnit}</span>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-semibold text-[#231919] leading-snug">
+                ${item.title}
+              </h3>
+              <p class="text-xs sm:text-sm text-[#6E5C5C] leading-relaxed">
+                ${item.shortDesc}
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-[#C89D7C]/35 flex items-center justify-between gap-2">
+              <span class="font-display text-lg font-semibold text-[#7A2E3A]">${item.price}</span>
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  data-open-treatment="${item.id}"
+                  class="min-h-[38px] rounded-xl bg-[#F3E8E4] hover:bg-[#EAD8D2] text-[#231919] border border-[#C89D7C]/55 text-xs font-semibold px-3 py-1.5 transition-colors cursor-pointer"
+                >
+                  ${ts.detailsBtn}
+                </button>
+                <button
+                  type="button"
+                  data-quick-book="${item.id}"
+                  class="min-h-[38px] rounded-xl bg-[#7A2E3A] hover:bg-[#61222C] text-white text-xs font-semibold px-3.5 py-1.5 transition-colors cursor-pointer"
+                >
+                  ${ts.bookBtn}
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join('');
+
+      document.querySelectorAll('.category-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.getAttribute('data-category');
+          renderTreatments(CONTENT[currentLang]);
+        });
+      });
+
+      document.querySelectorAll('[data-open-treatment]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openTreatmentModal(btn.getAttribute('data-open-treatment'));
+        });
+      });
+
+      document.querySelectorAll('[data-quick-book]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openBookingModal(btn.getAttribute('data-quick-book'));
+        });
+      });
+    }
+
+    function renderJournal(c) {
+      const js = c.journalSection;
+      document.getElementById('journalTag').textContent = js.tag;
+      document.getElementById('journalTitle').textContent = js.title;
+      document.getElementById('journalSubtitle').textContent = js.subtitle;
+
+      document.getElementById('blogGrid').innerHTML = js.posts
+        .map(
+          (post) => `
+          <article class="card-lift rounded-3xl bg-[#FAF6F4] border border-[#C89D7C]/55 p-5 sm:p-6 flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="rounded-full bg-[#F3E8E4] text-[#7A2E3A] font-bold px-3 py-0.5 border border-[#C89D7C]/45">
+                  ${post.tag}
+                </span>
+                <span class="text-[#6E5C5C] font-medium">${post.readTime}</span>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-semibold text-[#231919] leading-snug">
+                ${post.title}
+              </h3>
+              <p class="text-xs sm:text-sm text-[#6E5C5C] leading-relaxed">
+                ${post.excerpt}
+              </p>
+            </div>
+
+            <div>
+              <button
+                type="button"
+                data-open-blog="${post.id}"
+                class="inline-flex items-center gap-1.5 min-h-[40px] rounded-xl bg-white hover:bg-[#F3E8E4] text-[#7A2E3A] border border-[#C89D7C]/65 text-xs font-semibold px-4 py-2 transition-colors cursor-pointer"
+              >
+                <span>${js.readArticleBtn}</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        `
+        )
+        .join('');
+
+      document.querySelectorAll('[data-open-blog]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openBlogModal(btn.getAttribute('data-open-blog'));
+        });
+      });
+    }
+
+    function renderHoursAndFooter(c) {
+      const hs = c.hoursSection;
+      document.getElementById('hoursTag').textContent = hs.tag;
+      document.getElementById('hoursTitle').textContent = hs.title;
+      document.getElementById('hoursDesc').textContent = hs.desc;
+      document.getElementById('studioHoursTable').innerHTML = hs.rows
+        .map(
+          (r) => `
+          <div class="py-2.5 flex items-center justify-between gap-4">
+            <span class="font-medium text-[#6E5C5C]">${r.day}</span>
+            <span class="font-semibold text-[#231919]">${r.time}</span>
+          </div>
+        `
+        )
+        .join('');
+      document.getElementById('studioAddressLine').textContent = hs.addressLine;
+      document.getElementById('studioPhoneLine').textContent = hs.phoneLine;
+      document.getElementById('consultCardBadge').textContent = hs.consultBadge;
+      document.getElementById('consultCardTitle').textContent = hs.consultTitle;
+      document.getElementById('consultCardDesc').textContent = hs.consultDesc;
+      document.getElementById('consultCardBtn').textContent = hs.consultBtn;
+
+      const f = c.footer;
+      document.getElementById('footerBrand').textContent = f.brand;
+      document.getElementById('footerTagline').textContent = f.tagline;
+      document.getElementById('footerAddressLabel').textContent = f.addressLabel;
+      document.getElementById('footerAddressValue').textContent = f.addressValue;
+      document.getElementById('footerLandmarkValue').textContent = f.landmarkValue;
+      document.getElementById('footerContactLabel').textContent = f.contactLabel;
+      document.getElementById('footerHoursSummary').textContent = f.hoursSummary;
+      document.getElementById('footerSocialLabel').textContent = f.socialLabel;
+      document.getElementById('mapCardTitle').textContent = f.mapTitle;
+      document.getElementById('openMapsLabel').textContent = f.openMaps;
+      document.getElementById('openGoogleMapsLink').href = SPECIALIST_LINKS.mapsUrl;
+      document.getElementById('mapPinText').textContent = f.mapPinText;
+      document.getElementById('footerLegal').innerHTML = `&copy; <span id="yearSpan">${new Date().getFullYear()}</span> ${f.legal}`;
+      document.getElementById('footerDisclaimer').textContent = f.disclaimer;
+    }
+
+    function populateBookingServiceOptions(selectedId) {
+      const c = CONTENT[currentLang];
+      const selectEl = document.getElementById('bookingService');
+      selectEl.innerHTML = c.treatmentsSection.items
+        .map(
+          (item) => `<option value="${item.id}">${item.title} (${item.duration} ${c.treatmentsSection.durationUnit} · ${item.price})</option>`
+        )
+        .join('');
+      if (selectedId) {
+        selectEl.value = selectedId;
+      }
+    }
+
+    function applyLanguage(lang) {
+      currentLang = CONTENT[lang] ? lang : 'en';
+      const c = CONTENT[currentLang];
+      renderHeroAndAbout(c);
+      renderTreatments(c);
+      renderJournal(c);
+      renderHoursAndFooter(c);
+      populateBookingServiceOptions(document.getElementById('bookingService').value || 'diag-consult');
+
+      if (activeTreatmentId) {
+        openTreatmentModal(activeTreatmentId);
+      }
+      if (activeBlogId) {
+        openBlogModal(activeBlogId);
+      }
+    }
+
+    // Modal Controls
+    function showModal(modalId) {
+      const el = document.getElementById(modalId);
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function hideModal(modalId) {
+      const el = document.getElementById(modalId);
+      el.classList.add('hidden');
+      el.classList.remove('flex');
+      if (
+        document.getElementById('treatmentModal').classList.contains('hidden') &&
+        document.getElementById('blogModal').classList.contains('hidden') &&
+        document.getElementById('bookingModal').classList.contains('hidden')
+      ) {
+        document.body.classList.remove('overflow-hidden');
+      }
+    }
+
+    function openTreatmentModal(treatmentId) {
+      const c = CONTENT[currentLang];
+      const m = c.modals;
+      const item = c.treatmentsSection.items.find((t) => t.id === treatmentId);
+      if (!item) return;
+
+      activeTreatmentId = treatmentId;
+      document.getElementById('tModalCategory').textContent = c.treatmentsSection.categories[item.category];
+      document.getElementById('tModalTitle').textContent = item.title;
+      document.getElementById('tModalMeta').textContent = `${item.duration} ${c.treatmentsSection.durationUnit} · ${item.price}`;
+      document.getElementById('tModalSummary').textContent = item.shortDesc;
+
+      document.getElementById('tModalStepsHeading').textContent = m.stepsHeading;
+      document.getElementById('tModalStepsList').innerHTML = item.steps.map((s) => `<li>${s}</li>`).join('');
+      document.getElementById('tModalDowntimeHeading').textContent = m.downtimeHeading;
+      document.getElementById('tModalDowntime').textContent = item.downtime;
+      document.getElementById('tModalAftercareHeading').textContent = m.aftercareHeading;
+      document.getElementById('tModalAftercare').textContent = item.aftercare;
+      document.getElementById('tModalContraLabel').textContent = m.contraLabel;
+      document.getElementById('tModalContraText').textContent = item.contraindications;
+      document.getElementById('tModalCloseBtnText').textContent = m.closeBtn;
+      document.getElementById('tModalBookBtnText').textContent = m.bookTreatmentBtn;
+
+      showModal('treatmentModal');
+    }
+
+    function openBlogModal(postId) {
+      const c = CONTENT[currentLang];
+      const m = c.modals;
+      const post = c.journalSection.posts.find((p) => p.id === postId);
+      if (!post) return;
+
+      activeBlogId = postId;
+      document.getElementById('bModalTag').textContent = post.tag;
+      document.getElementById('bModalReadTime').textContent = post.readTime;
+      document.getElementById('bModalTitle').textContent = post.title;
+      document.getElementById('bModalBody').innerHTML = post.paragraphs.map((para) => `<p>${para}</p>`).join('');
+      document.getElementById('bModalTakeawayHeading').textContent = m.takeawayHeading;
+      document.getElementById('bModalTakeaway').textContent = post.takeaway;
+      document.getElementById('bModalCloseBtnText').textContent = m.backToJournalBtn;
+      document.getElementById('bModalBookBtnText').textContent = m.bookRelatedBtn;
+
+      showModal('blogModal');
+    }
+
+    function openBookingModal(serviceId = 'diag-consult') {
+      const c = CONTENT[currentLang];
+      const m = c.modals;
+
+      document.getElementById('bookModalBadge').textContent = m.bookingBadge;
+      document.getElementById('bookModalTitle').textContent = m.bookingTitle;
+      document.getElementById('bookModalSub').textContent = m.bookingSub;
+      document.getElementById('labelServiceSelect').textContent = m.labelService;
+      document.getElementById('labelDateInput').textContent = m.labelDate;
+      document.getElementById('labelSlotSelect').textContent = m.labelSlot;
+      document.getElementById('labelClientName').textContent = m.labelName;
+      document.getElementById('labelClientPhone').textContent = m.labelPhone;
+      document.getElementById('labelClientNotes').textContent = m.labelNotes;
+      document.getElementById('clientName').placeholder = m.placeholderName;
+      document.getElementById('clientPhone').placeholder = m.placeholderPhone;
+      document.getElementById('clientNotes').placeholder = m.placeholderNotes;
+      document.getElementById('submitBookingBtn').textContent = m.submitBooking;
+
+      populateBookingServiceOptions(serviceId);
+
+      const dateInput = document.getElementById('bookingDate');
+      if (!dateInput.value) {
+        const tomorrow = new Date(Date.now() + 86400000);
+        dateInput.value = tomorrow.toISOString().split('T')[0];
+      }
+
+      document.getElementById('bookingForm').classList.remove('hidden');
+      document.getElementById('bookingConfirmation').classList.add('hidden');
+      showModal('bookingModal');
+    }
+
+    function setupEvents() {
+      document.getElementById('langSelect').addEventListener('change', (e) => {
+        applyLanguage(e.target.value);
+      });
+
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileNavDrawer');
+      mobileBtn.addEventListener('click', () => {
+        const isOpen = !mobileDrawer.classList.contains('hidden');
+        mobileDrawer.classList.toggle('hidden', isOpen);
+        mobileBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.querySelectorAll('[data-open-booking]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          mobileDrawer.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+          const preselectConsult = btn.getAttribute('data-preselect-consult') === 'true';
+          openBookingModal(preselectConsult ? 'diag-consult' : undefined);
+        });
+      });
+
+      // Close Treatment Modal
+      document.getElementById('closeTreatmentModal').addEventListener('click', () => {
+        activeTreatmentId = null;
+        hideModal('treatmentModal');
+      });
+      document.getElementById('tModalCloseSecondary').addEventListener('click', () => {
+        activeTreatmentId = null;
+        hideModal('treatmentModal');
+      });
+      document.getElementById('tModalBookBtn').addEventListener('click', () => {
+        const chosenId = activeTreatmentId;
+        activeTreatmentId = null;
+        hideModal('treatmentModal');
+        openBookingModal(chosenId);
+      });
+
+      // Close Blog Modal
+      document.getElementById('closeBlogModal').addEventListener('click', () => {
+        activeBlogId = null;
+        hideModal('blogModal');
+      });
+      document.getElementById('bModalCloseSecondary').addEventListener('click', () => {
+        activeBlogId = null;
+        hideModal('blogModal');
+      });
+      document.getElementById('bModalBookBtn').addEventListener('click', () => {
+        const post = CONTENT[currentLang].journalSection.posts.find((p) => p.id === activeBlogId);
+        const relatedId = post ? post.relatedServiceId : 'diag-consult';
+        activeBlogId = null;
+        hideModal('blogModal');
+        openBookingModal(relatedId);
+      });
+
+      // Close Booking Modal
+      document.getElementById('closeBookingModal').addEventListener('click', () => {
+        hideModal('bookingModal');
+      });
+      document.getElementById('bookAnotherBtn').addEventListener('click', () => {
+        document.getElementById('bookingForm').classList.remove('hidden');
+        document.getElementById('bookingConfirmation').classList.add('hidden');
+      });
+
+      // Submit Booking Form
+      document.getElementById('bookingForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const c = CONTENT[currentLang];
+        const m = c.modals;
+        const serviceObj = c.treatmentsSection.items.find(
+          (i) => i.id === document.getElementById('bookingService').value
+        );
+        const dateVal = document.getElementById('bookingDate').value;
+        const slotVal = document.getElementById('bookingSlot').value;
+        const nameVal = document.getElementById('clientName').value.trim();
+        const phoneVal = document.getElementById('clientPhone').value.trim();
+        const notesVal = document.getElementById('clientNotes').value.trim();
+
+        document.getElementById('confirmBadgeText').textContent = m.confirmBadge;
+        document.getElementById('confirmTitle').textContent = m.confirmTitle;
+        document.getElementById('confirmSummary').textContent = m.confirmSummary;
+        document.getElementById('bookAnotherText').textContent = m.bookAnother;
+
+        document.getElementById('confirmDetailsBox').innerHTML = `
+          <p><strong>${m.labelService}:</strong> ${serviceObj ? serviceObj.title : ''}</p>
+          <p><strong>${m.labelDate}:</strong> ${dateVal} · ${slotVal}</p>
+          <p><strong>${m.labelName}:</strong> ${nameVal} (${phoneVal})</p>
+          ${notesVal ? `<p><strong>${m.labelNotes}:</strong> ${notesVal}</p>` : ''}
+        `;
+
+        document.getElementById('bookingForm').classList.add('hidden');
+        document.getElementById('bookingConfirmation').classList.remove('hidden');
+      });
+
+      // Escape key closes active modal
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          activeTreatmentId = null;
+          activeBlogId = null;
+          hideModal('treatmentModal');
+          hideModal('blogModal');
+          hideModal('bookingModal');
+        }
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderSocialLinks();
+      setupEvents();
+      applyLanguage(document.getElementById('langSelect').value);
+    });
+  </script>
+</body>
+</html>
